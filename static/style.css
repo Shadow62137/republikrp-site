@@ -1,0 +1,62 @@
+body {
+    background: linear-gradient(135deg, #000000, #001f4d, #ffffff, #ff0000);
+    background-attachment: fixed;
+    color: white;
+    text-align: center;
+    font-family: Arial;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.logo-left {
+    width: 120px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px #ff003c;
+}
+
+.header-text {
+    text-align: left;
+}
+
+/* TEXTE METIERS + STAFF */
+section p {
+    color: black;
+    font-weight: bold;
+}
+
+/* COULEURS FR */
+.bleu {
+    color: #1f3cff;
+}
+
+.blanc {
+    color: #ffffff;
+}
+
+.rouge {
+    color: #ff0000;
+}
+
+/* BOUTON DISCORD */
+.discord-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 25px;
+    background: linear-gradient(90deg, #1f3cff, #ffffff, #ff0000);
+    color: black;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* MENU */
+nav {
+    margin-bottom: 20px;
+    font-weight: bold;
+}
